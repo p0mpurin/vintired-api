@@ -1,0 +1,31 @@
+# runtime and private state
+.secrets/
+data/
+captures/
+.browser-profiles/
+.rae-output/
+.rae-home/
+.analysis-assets/
+.codex-*/
+.env
+.env.*
+!.env.example
+*.har
+*.png
+*.tmp
+
+# environments and dependencies
+.venv/
+node_modules/
+.uv-*/
+.npm-cache/
+.rae-src/
+
+# python artefacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# temporary working directories
+tmp*/
+
